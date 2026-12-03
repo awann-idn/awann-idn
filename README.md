@@ -76,15 +76,6 @@ Sistem pelaporan titik api karhutla berbasis web untuk Sumatera Selatan (bersama
 
 ---
 
-### Stats
-
-<div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=awann-idn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=awann-idn&layout=compact&theme=tokyonight&hide_border=true&langs_count=5" />
-</div>
-
----
-
 ### Other
 
 [Frontend GDGoC 25/26](https://github.com/awann-idn/Frontend-Development-GDGoC-25-26-Division-Learning) — materi live coding sesi belajar divisi frontend GDGoC.
