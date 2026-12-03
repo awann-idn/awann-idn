@@ -1,102 +1,90 @@
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&random=false&width=640&lines=Nuredy+Rahma+Gunawan;Fullstack+Developer;Mahasiswa+Sistem+Informasi;Building+for+the+web" alt="Typing animation" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=awann-idn&color=dc2626&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
-
-<br/><br/>
-
-<!-- Ganti example.com dengan link website kalau sudah jadi -->
-<a href="https://example.com">
-  <img src="https://img.shields.io/badge/Website-DC2626?style=for-the-badge" alt="Website" />
-</a>
-<a href="https://www.instagram.com/nuredyram_/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<!-- TODO: tambahkan LinkedIn setelah profilnya dirapikan -->
-
+  <img src="assets/whiteboard-hero.jpg" alt="Awan's Whiteboard Desk" width="100%" />
 </div>
 
----
-
-### 👋 Tentang
-
-Nuredy Rahma Gunawan, biasa dipanggil Awan. Saat ini sedang berkuliah di Universitas Sriwijaya jurusan Sistem Informasi sekaligus di Universitas Terbuka jurusan Hukum. Berfokus pada pengembangan web sebagai Fullstack Developer dengan tech stack berikut:
-
----
-
-### 🧰 Tech Stack
+<p align="right">
+  <a href="https://github.com/awann-idn">
+    <img src="https://komarev.com/ghpvc/?username=awann-idn&color=dc2626&style=flat&label=Profile+views" alt="Profile Views" />
+  </a>
+</p>
 
 <div align="center">
 
-**Frontend**
+# Awan
 
-<img src="https://img.shields.io/badge/Next.js_14-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+**Fullstack Developer** · **Closirrus**
+Information Systems @ Universitas Sriwijaya & Law @ Universitas Terbuka · Bandar Lampung, Indonesia (GMT+7)
 
-<br/><br/>
-
-**Backend & Data**
-
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-<img src="https://img.shields.io/badge/Upstash_Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Upstash Redis" />
-
-<br/><br/>
-
-**Tools & Deploy**
-
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+[![Portfolio](https://img.shields.io/badge/Closirrus-000?style=flat&logo=vercel&logoColor=white)](https://portofolio-website-awann.vercel.app)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:naawaa1903@gmail.com)
+[![Instagram](https://img.shields.io/badge/@nuredyram__-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/nuredyram_)
 
 </div>
 
 ---
 
-### 💼 Portofolio
+### How I Think
 
-**SIGAP** adalah sistem pelaporan titik api karhutla berbasis web untuk Sumatera Selatan yang dikembangkan bersama tim Infinitera. Setiap laporan diverifikasi melalui pencocokan lokasi GPS dengan metadata foto, lalu ditinjau oleh petugas BPBD sebelum tampil di peta publik.
+Nggak asal ngoding. Setiap ketemu masalah baru, ini loop yang gue pake:
 
-<p align="center">
-  <a href="https://sigap-infinitera.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-sigap--infinitera.vercel.app-DC2626?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" />
+> **`[ MASALAH / TOPIK BARU ]`**
+
+| Step | Phase | Eksekusi |
+| :--- | :--- | :--- |
+| **01** | **Triage** `Cynefin` | Baca medan dulu: SOP, Analisis, Eksperimen, atau Krisis. |
+| **02** | **Deconstruct & Absorb** | Kupas sampai akar (*First Principles*) + tes paham (*Feynman*). |
+| **03** | **Map & Invert** | Cari 20% yang ngaruh 80% + blokir skenario paling fatal. |
+| **04** | **Architect & Build** | Bikin prototipe kasar secepatnya. Jalan dulu, rapiin nanti. |
+| **05** | **Live Navigate** `OODA` | Loop cepat: `Observe ⇄ Orient ⇄ Decide ⇄ Act`. |
+| **06** | **Calibrate & Codify** | Audit akar masalah, lalu simpan polanya buat kasus berikutnya. |
+
+> ↺ *Balik ke langkah **02** atau **03** kalau ketemu variabel fundamental baru.*
+
+---
+
+### Selected Work
+
+#### **Kedai Kiry** — *Restaurant Management System* (`Backend Engineer`, Sep 2025 – Present)
+Sistem manajemen restoran terpusat (menu, pesanan dapur, struk/receipt, dan workflow staf).
+- **Deliverables:** Skema database relasional ternormalisasi, 40+ REST endpoints di 6 modul inti, role-based access control, rata-rata respons API `< 100 ms`.
+- **Stack:** `Node.js` · `Express` · `MySQL` · `REST API`
+
+#### **MathC** — *Frontend Learning Platform* (`Frontend Developer`, 2026)
+Platform latihan matematika interaktif dengan simulasi ujian, timer, umpan balik visual instan, dan pelacak progres.
+- **Deliverables:** 6 tipe soal interaktif, responsif di 4 breakpoint, interaction delay `< 50 ms`.
+- **Stack:** `React` · `TypeScript` · `CSS Modules` · `REST API`
+
+#### **Closirrus** — *Interactive Whiteboard Portfolio*
+Portofolio personal bergaya papan tulis interaktif (drag panel, pan/zoom kanvas, mode coret-coret ala Excalidraw/tldraw).
+- **Live:** [portofolio-website-awann.vercel.app](https://portofolio-website-awann.vercel.app)
+- **Stack:** `React` · `Vite`
+
+#### **SIGAP** — *Wildfire Hotspot Reporting System*
+Sistem pelaporan titik api karhutla berbasis web untuk Sumatera Selatan (bersama tim Infinitera), dilengkapi validasi GPS vs EXIF foto, rate limiting per perangkat, dan dashboard verifikasi BPBD sebelum tayang ke peta publik.
+- **Live:** [sigap-infinitera.vercel.app](https://sigap-infinitera.vercel.app) · **Repo:** [awann-idn/sigap](https://github.com/awann-idn/sigap)
+- **Stack:** `Next.js 14` · `TypeScript` · `PostgreSQL (Neon)` · `Upstash Redis` · `Supabase Storage` · `Three.js`
+
+---
+
+### Languages and Tools
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,ts,vite,css,nodejs,express,mysql,nextjs,postgres,redis,supabase,threejs,git,vercel&perline=7" alt="Languages and Tools" />
   </a>
 </p>
 
 ---
 
-### 📊 GitHub Stats
+### Stats
 
 <div align="center">
-
-<img height="180" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=awann-idn&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=DC2626&icon_color=F87171&text_color=C9D1D9&ring_color=DC2626" />
-<img height="180" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=awann-idn&layout=compact&hide_border=true&langs_count=6&bg_color=0D1117&title_color=DC2626&text_color=C9D1D9" />
-
-<br/><br/>
-
-<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=awann-idn&background=0D1117&ring=DC2626&fire=DC2626&currStreakLabel=DC2626&hide_border=true" />
-
-<br/><br/>
-
-<img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=awann-idn&bg_color=0D1117&color=DC2626&line=DC2626&point=F87171&hide_border=true" />
-
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=awann-idn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=awann-idn&layout=compact&theme=tokyonight&hide_border=true&langs_count=5" />
 </div>
 
 ---
 
-### 📚 Lainnya
+### Other
 
-🎓 **[Frontend GDGoC 25/26](https://github.com/awann-idn/Frontend-Development-GDGoC-25-26-Division-Learning)**: kumpulan materi live coding dari sesi pembelajaran divisi Frontend GDGoC.
-
----
-
-<div align="center">
-
-Terima kasih sudah berkunjung 👋
-
-</div>
+[Frontend GDGoC 25/26](https://github.com/awann-idn/Frontend-Development-GDGoC-25-26-Division-Learning) — materi live coding sesi belajar divisi frontend GDGoC.
